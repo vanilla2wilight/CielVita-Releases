@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "versionDate": "2026-12-10",
-      "versionDescription": "v1.0.4：修复右划复制条目的列表重叠与闪白问题；恢复左划到底删除手势（保留二次确认）；常用食材库云端同步从 Personal Hub 解耦，支持关闭同步 / Google Drive 独立直连授权 / 预留 iCloud Drive 入口。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.4/CielVita-1.0.4.ipa",
-      "size": 4325211,
+      "versionDescription": "v1.0.5：修复 Google Health 直连 API 批量删除 HTTP 403 报错并自动清理跨客户端不可删队列；区分显示待推送与待删云端数量；手动 Bearer Token 默认隐藏并改为开关控制。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.5/CielVita-1.0.5.ipa",
+      "size": 4330219,
       "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "6",
+          "date": "2026-12-10",
+          "localizedDescription": "v1.0.5：修复 Google Health 直连 API 批量删除 HTTP 403 报错并自动清理跨客户端不可删队列；区分显示待推送与待删云端数量；手动 Bearer Token 默认隐藏并改为开关控制。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.5/CielVita-1.0.5.ipa",
+          "size": 4330219,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.4",
           "buildVersion": "5",
