@@ -1,0 +1,46 @@
+{
+  "name": "Ciel Vita Releases",
+  "identifier": "com.cielvita.releases",
+  "subtitle": "Official SideStore release channel for Ciel Vita",
+  "description": "Public SideStore and AltStore release source for Ciel Vita (iOS).",
+  "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/source.json",
+  "website": "https://github.com/vanilla2wilight/CielVita-Releases",
+  "tintColor": "#2563EB",
+  "apps": [
+    {
+      "name": "Ciel Vita",
+      "bundleIdentifier": "com.cielvita.healthagent",
+      "developerName": "Vanilla",
+      "subtitle": "AI 饮食与饮水健康记录",
+      "localizedDescription": "专注饮水节律与饮食营养记录的轻量 iOS 健康应用。支持多渠道自带 AI 模型识别、常用食材库、12 时段饮水节律热力图与系统捷径联动。",
+      "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
+      "tintColor": "#2563EB",
+      "category": "health-fitness",
+      "version": "1.0",
+      "versionDate": "2026-12-10",
+      "versionDescription": "首个公开发布版本：支持饮水与饮食记录、12 时段饮水节律热力图、宏量供能复盘、常用食材库、多渠道 AI 营养识别与系统捷径联动。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.0/CielVita-1.0.0.ipa",
+      "size": 4019387,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "首个公开发布版本：支持饮水与饮食记录、12 时段饮水节律热力图、宏量供能复盘、常用食材库、多渠道 AI 营养识别与系统捷径联动。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.0/CielVita-1.0.0.ipa",
+          "size": 4019387,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于拍摄餐食照片并由 AI 估算营养成分",
+          "NSPhotoLibraryUsageDescription": "用于选取餐食照片并由 AI 估算营养成分"
+        }
+      }
+    }
+  ],
+  "news": []
+}
