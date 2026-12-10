@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "versionDate": "2026-12-10",
-      "versionDescription": "首个公开发布版本：支持饮水与饮食记录、12 时段饮水节律热力图、宏量供能复盘、常用食材库、多渠道 AI 营养识别与系统捷径联动。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.0/CielVita-1.0.0.ipa",
-      "size": 4015718,
+      "versionDescription": "Ciel Vita v1.0.1: Google Health direct OAuth with pre-filled iOS Client ID, interactive daily goal estimator, full destructive action confirmations, toast host scoping, and UI refinements.",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.1/CielVita-1.0.1.ipa",
+      "size": 4166481,
       "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-10",
+          "localizedDescription": "Ciel Vita v1.0.1: Google Health direct OAuth with pre-filled iOS Client ID, interactive daily goal estimator, full destructive action confirmations, toast host scoping, and UI refinements.",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.1/CielVita-1.0.1.ipa",
+          "size": 4166481,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1",
