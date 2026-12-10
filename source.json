@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "versionDate": "2026-12-10",
-      "versionDescription": "Ciel Vita v1.0.2: Google Health v4 direct API full sync fix (civil_start_time filter, SessionTimeInterval offsets, Operation receipt parsing, isolated direct API URL) and long-press floating entry detail card with CoreHaptics pull-to-dismiss.",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.2/CielVita-1.0.2.ipa",
-      "size": 4285073,
+      "versionDescription": "v1.0.3：含咖啡因饮品（含 0 kcal 黑咖啡/纯茶）同步至 Google Health nutrition-log（CAFFEINE 字段）；修正黑咖啡、电解质水、拿铁等内置饮水预设与离线配方数据并自动迁移旧默认值。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.3/CielVita-1.0.3.ipa",
+      "size": 4285606,
       "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-10",
+          "localizedDescription": "v1.0.3：含咖啡因饮品（含 0 kcal 黑咖啡/纯茶）同步至 Google Health nutrition-log（CAFFEINE 字段）；修正黑咖啡、电解质水、拿铁等内置饮水预设与离线配方数据并自动迁移旧默认值。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.3/CielVita-1.0.3.ipa",
+          "size": 4285606,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.2",
           "buildVersion": "3",
