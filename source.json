@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "versionDate": "2026-12-10",
-      "versionDescription": "Ciel Vita v1.0.1: Google Health direct OAuth with pre-filled iOS Client ID, interactive daily goal estimator, full destructive action confirmations, toast host scoping, and UI refinements.",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.1/CielVita-1.0.1.ipa",
-      "size": 4166481,
+      "versionDescription": "Ciel Vita v1.0.2: Google Health v4 direct API full sync fix (civil_start_time filter, SessionTimeInterval offsets, Operation receipt parsing, isolated direct API URL) and long-press floating entry detail card with CoreHaptics pull-to-dismiss.",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.2/CielVita-1.0.2.ipa",
+      "size": 4285073,
       "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-10",
+          "localizedDescription": "Ciel Vita v1.0.2: Google Health v4 direct API full sync fix (civil_start_time filter, SessionTimeInterval offsets, Operation receipt parsing, isolated direct API URL) and long-press floating entry detail card with CoreHaptics pull-to-dismiss.",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.2/CielVita-1.0.2.ipa",
+          "size": 4285073,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.1",
           "buildVersion": "2",
