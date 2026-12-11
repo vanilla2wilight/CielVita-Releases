@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "versionDate": "2026-12-11",
-      "versionDescription": "1. 智能录入多条目拆分为独立圆角卡片并展示分类实时小计；2. AI 模型支持多渠道自动备选故障转移（单配置开关与优先级拖拽排序，单次兜底不改默认主力）；3. 饮品新增「汤品」分类，支持 AI 按食材估算容量与营养素、手动录入纯手填营养素，同时计入饮水量与饮食热量。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.7/CielVita-1.0.7.ipa",
-      "size": 4520983,
+      "versionDescription": "1. 智能录入支持盖浇饭、浇头面、意面等复合餐品一键瞬时拆分（首轮预埋子项，0 ms 原地拆为独立卡片单独调分量）；2. 修复智能录入中所有饮食卡片、拆分子卡片与饮水卡片的左滑删除交互及居中确认弹窗。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.8/CielVita-1.0.8.ipa",
+      "size": 4556130,
       "versions": [
+        {
+          "version": "1.0.8",
+          "buildVersion": "9",
+          "date": "2026-12-11",
+          "localizedDescription": "1. 智能录入支持盖浇饭、浇头面、意面等复合餐品一键瞬时拆分（首轮预埋子项，0 ms 原地拆为独立卡片单独调分量）；2. 修复智能录入中所有饮食卡片、拆分子卡片与饮水卡片的左滑删除交互及居中确认弹窗。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.8/CielVita-1.0.8.ipa",
+          "size": 4556130,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.7",
           "buildVersion": "8",
