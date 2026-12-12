@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "versionDate": "2026-12-12",
-      "versionDescription": "1. 智能识别照片自动读取 EXIF/TIFF 拍摄时间作为记录时间（覆盖相册选图、系统捷径与相机拍照），并按拍摄时段自动匹配默认餐次；2. 跨天历史照片自动展开完整日期+时间选择，支持随时手动微调。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.9/CielVita-1.0.9.ipa",
-      "size": 4575571,
+      "versionDescription": "1. 饮水快捷录入自动记住上次选择的容量，优化滑杆单调边界体验；2. 加固 Google Health 双向同步、在途删除撤销保护、分页拉取与多渠道 AI Keychain 隔离；3. 完善复合餐食缩放后拆分的营养/克重守恒与实体餐食去重保护；4. 补全简中/繁中/英文三语翻译、Siri 快捷指令与无障碍大字体适配。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.10/CielVita-1.0.10.ipa",
+      "size": 4428150,
       "versions": [
+        {
+          "version": "1.0.10",
+          "buildVersion": "11",
+          "date": "2026-12-12",
+          "localizedDescription": "1. 饮水快捷录入自动记住上次选择的容量，优化滑杆单调边界体验；2. 加固 Google Health 双向同步、在途删除撤销保护、分页拉取与多渠道 AI Keychain 隔离；3. 完善复合餐食缩放后拆分的营养/克重守恒与实体餐食去重保护；4. 补全简中/繁中/英文三语翻译、Siri 快捷指令与无障碍大字体适配。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.0.10/CielVita-1.0.10.ipa",
+          "size": 4428150,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.9",
           "buildVersion": "10",
@@ -118,7 +127,9 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "用于拍摄餐食照片并由 AI 估算营养成分",
-          "NSPhotoLibraryUsageDescription": "用于选取餐食照片并由 AI 估算营养成分"
+          "NSPhotoLibraryUsageDescription": "用于选取餐食照片并由 AI 估算营养成分",
+          "NSHealthShareUsageDescription": "用于读取健康记录状态以配合饮水与饮食同步",
+          "NSHealthUpdateUsageDescription": "用于将饮水与饮食营养记录同步写入 Apple 健康"
         }
       }
     }
