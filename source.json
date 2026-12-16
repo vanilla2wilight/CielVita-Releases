@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.1",
-      "versionDate": "2026-12-13",
-      "versionDescription": "1. 新增首次启动 3D 交互引导（Onboarding）：5 层 120Hz 视差天幕、隐私优先免授权选图说明与一键开启相机引导，支持在「设置 → 帮助」随时重看；2. 饮水快捷录入与记录编辑全面支持自定义饮品名称，自动去重冗余品类标签；3. 今日与历史记录「全部」视图空状态统一升级为 Ciel Vita 极简品牌符号，并新增桌面长按「智能录入」专属图标；4. 完整适配简中、繁中、英文三语本地化与无障碍动态字号。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1/CielVita-1.1.ipa",
-      "size": 8392072,
+      "version": "1.1.1",
+      "versionDate": "2026-12-16",
+      "versionDescription": "1. 统一主屏幕长按菜单「智能录入」图标尺寸与线宽，与饮食/饮水图标视觉对齐；2. 拆分「纯牛奶」（150 kcal）与「无糖豆浆」（80 kcal）独立预设并补齐三语与智能分流；3. 新增饮水未填备注时默认留白，移除记录列表空副标题后的多余圆点。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1.1/CielVita-1.1.1.ipa",
+      "size": 8392766,
       "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "13",
+          "date": "2026-12-16",
+          "localizedDescription": "1. 统一主屏幕长按菜单「智能录入」图标尺寸与线宽，与饮食/饮水图标视觉对齐；2. 拆分「纯牛奶」（150 kcal）与「无糖豆浆」（80 kcal）独立预设并补齐三语与智能分流；3. 新增饮水未填备注时默认留白，移除记录列表空副标题后的多余圆点。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1.1/CielVita-1.1.1.ipa",
+          "size": 8392766,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.1",
           "buildVersion": "12",
