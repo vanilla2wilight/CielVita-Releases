@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.1.1",
-      "versionDate": "2026-12-16",
-      "versionDescription": "1. 统一主屏幕长按菜单「智能录入」图标尺寸与线宽，与饮食/饮水图标视觉对齐；2. 拆分「纯牛奶」（150 kcal）与「无糖豆浆」（80 kcal）独立预设并补齐三语与智能分流；3. 新增饮水未填备注时默认留白，移除记录列表空副标题后的多余圆点。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1.1/CielVita-1.1.1.ipa",
-      "size": 8392766,
+      "version": "1.1.2",
+      "versionDate": "2026-12-17",
+      "versionDescription": "1. 智能录入支持正确解析快餐与外卖套餐（套餐名仅作上下文检索，按实际明细拆分为独立饮食与饮品条目，过滤广告横幅与优惠券防重复计入）；2. 智能录入页支持点击图片区域全屏查看原图（支持双指缩放，单击即关闭）。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1.2/CielVita-1.1.2.ipa",
+      "size": 8413108,
       "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "14",
+          "date": "2026-12-17",
+          "localizedDescription": "1. 智能录入支持正确解析快餐与外卖套餐（套餐名仅作上下文检索，按实际明细拆分为独立饮食与饮品条目，过滤广告横幅与优惠券防重复计入）；2. 智能录入页支持点击图片区域全屏查看原图（支持双指缩放，单击即关闭）。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1.2/CielVita-1.1.2.ipa",
+          "size": 8413108,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.1.1",
           "buildVersion": "13",
