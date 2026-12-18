@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.1.2",
-      "versionDate": "2026-12-17",
-      "versionDescription": "1. 智能录入支持正确解析快餐与外卖套餐（套餐名仅作上下文检索，按实际明细拆分为独立饮食与饮品条目，过滤广告横幅与优惠券防重复计入）；2. 智能录入页支持点击图片区域全屏查看原图（支持双指缩放，单击即关闭）。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.1.2/CielVita-1.1.2.ipa",
-      "size": 8413108,
+      "version": "1.2.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "v1.2.0: 新增公开食材库订阅（首批支持麦当劳中国、老乡鸡）、未订阅品牌按需在线校准与一键订阅、自建品牌库 Pack v1 开放协议（支持 HTTPS URL / 本地 JSON / 剪贴板 / Deep Link 导入）。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.2.0/CielVita-1.2.0.ipa",
+      "size": 8709635,
       "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "15",
+          "date": "2026-12-19",
+          "localizedDescription": "v1.2.0: 新增公开食材库订阅（首批支持麦当劳中国、老乡鸡）、未订阅品牌按需在线校准与一键订阅、自建品牌库 Pack v1 开放协议（支持 HTTPS URL / 本地 JSON / 剪贴板 / Deep Link 导入）。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.2.0/CielVita-1.2.0.ipa",
+          "size": 8709635,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.1.2",
           "buildVersion": "14",
