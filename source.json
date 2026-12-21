@@ -17,12 +17,21 @@
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.2.0",
-      "versionDate": "2026-12-19",
-      "versionDescription": "v1.2.0: 新增公开食材库订阅（首批支持麦当劳中国、老乡鸡）、未订阅品牌按需在线校准与一键订阅、自建品牌库 Pack v1 开放协议（支持 HTTPS URL / 本地 JSON / 剪贴板 / Deep Link 导入）。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.2.0/CielVita-1.2.0.ipa",
-      "size": 8709635,
+      "version": "1.2.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "v1.2.1: 优化悬浮详情卡视觉（移除下拉关闭提示）、饮水列表单行精简（营养成分收进详情页）、AI 饮品识别名称与详情分离、修复品牌库饮品单位与备注容量一致性。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.2.1/CielVita-1.2.1.ipa",
+      "size": 8706359,
       "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "16",
+          "date": "2026-12-21",
+          "localizedDescription": "v1.2.1: 优化悬浮详情卡视觉（移除下拉关闭提示）、饮水列表单行精简（营养成分收进详情页）、AI 饮品识别名称与详情分离、修复品牌库饮品单位与备注容量一致性。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.2.1/CielVita-1.2.1.ipa",
+          "size": 8706359,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.0",
           "buildVersion": "15",
