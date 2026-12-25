@@ -13,16 +13,25 @@
       "bundleIdentifier": "com.cielvita.healthagent",
       "developerName": "Vanilla",
       "subtitle": "AI 饮食与饮水健康记录",
-      "localizedDescription": "专注饮水节律与饮食营养记录的轻量 iOS 健康应用。支持多渠道自带 AI 模型识别、常用食材库、12 时段饮水节律热力图与系统捷径联动。",
+      "localizedDescription": "快速记录饮水和饮食，按周核对饮水、热量和蛋白质。支持离线手动记录，也可配置自己的 AI 模型识别餐食。开启航程模式，随每日记录收集城市登机牌。",
       "iconURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Releases/main/icon.png",
       "tintColor": "#2563EB",
       "category": "health-fitness",
-      "version": "1.2.1",
-      "versionDate": "2026-12-21",
-      "versionDescription": "v1.2.1: 优化悬浮详情卡视觉（移除下拉关闭提示）、饮水列表单行精简（营养成分收进详情页）、AI 饮品识别名称与详情分离、修复品牌库饮品单位与备注容量一致性。",
-      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.2.1/CielVita-1.2.1.ipa",
-      "size": 8706359,
+      "version": "1.3.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "v1.3.0：新增可选的航程模式、飞行护照和「赠你一程」。按周核对饮水、热量与蛋白质明细，支持快捷白水、撤销、跨日补录与加密换机备份。此未签名版不启用 Apple 健康和 iCloud。",
+      "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.3.0/CielVita-1.3.0.ipa",
+      "size": 54162311,
       "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "27",
+          "date": "2026-12-25",
+          "localizedDescription": "v1.3.0：新增可选的航程模式、飞行护照和「赠你一程」。按周核对饮水、热量与蛋白质明细，支持快捷白水、撤销、跨日补录与加密换机备份。此未签名版不启用 Apple 健康和 iCloud。",
+          "downloadURL": "https://github.com/vanilla2wilight/CielVita-Releases/releases/download/v1.3.0/CielVita-1.3.0.ipa",
+          "size": 54162311,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.1",
           "buildVersion": "16",
@@ -171,10 +180,11 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "用于拍摄餐食照片并由 AI 估算营养成分",
-          "NSPhotoLibraryUsageDescription": "用于选取餐食照片并由 AI 估算营养成分",
-          "NSHealthShareUsageDescription": "用于读取健康记录状态以配合饮水与饮食同步",
-          "NSHealthUpdateUsageDescription": "用于将饮水与饮食营养记录同步写入 Apple 健康"
+          "NSCameraUsageDescription": "用于拍摄餐食照片并由 AI 估算营养成分，或扫描航程邀请二维码",
+          "NSHealthShareUsageDescription": "读取由 Ciel Vita 写入的饮水和营养数据，用于核对和恢复记录。",
+          "NSHealthUpdateUsageDescription": "用于将饮水与饮食营养记录同步写入 Apple 健康",
+          "NSPhotoLibraryAddUsageDescription": "将你选择保存的航程笺添加到相册。",
+          "NSPhotoLibraryUsageDescription": "用于选取餐食照片并由 AI 估算营养成分"
         }
       }
     }
